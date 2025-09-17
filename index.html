@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularios</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+               <li><a href="#Home">Home</a></li>
+               <li><a href="#Sobre">Sobre</a></li>
+               <li><a href="#Contatos">Contatos</a></li>
+            </ul>
+        </nav>
+    </header>
+   <section class="Home" id="Home"><h1>Home</h1></section>
+   <section class="Sobre" id="Sobre"><h1>Sobre</h1></section>
+   <section class="Contatos" id="Contatos"><h1>Contatos</h1>
+        <form action="op.php" method="post">
+            <label for="Nome">Nome</label>
+            <input id="Nome" type="text" placeholder="Nome" name="Nome" required>
+            <label for="numeros">Número</label>
+            <input id="numero" type="number" placeholder="números" name="numeros" required>
+            <label for="Senha">Senha</label>
+            <input id="Senha" type="password" placeholder="Senha" name="Senha" required>
+            <label for="data">Data Nascimento</label>
+            <input id="data" type="date" placeholder="Data" name="data" required>
+            <label for="arquivo">Enviar Arquivo</label>
+            <input id="arquivo" type="file" placeholder="arquivo" name="arquivo" required>
+            <input type="submit" name="Enviar" id="Enviar" value="Enviar">
+        </form>
+    </section> 
+</body>
+</html>
