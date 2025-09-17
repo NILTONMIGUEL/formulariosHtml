@@ -20,17 +20,22 @@
    <section class="Sobre" id="Sobre"><h1>Sobre</h1></section>
    <section class="Contatos" id="Contatos"><h1>Contatos</h1>
         <form action="op.php" method="post">
-            <label for="Nome">Nome</label>
-            <input id="Nome" type="text" placeholder="Nome" name="Nome" required>
-            <label for="numeros">Número</label>
-            <input id="numero" type="number" placeholder="números" name="numeros" required>
-            <label for="Senha">Senha</label>
-            <input id="Senha" type="password" placeholder="Senha" name="Senha" required>
-            <label for="data">Data Nascimento</label>
-            <input id="data" type="date" placeholder="Data" name="data" required>
-            <label for="arquivo">Enviar Arquivo</label>
-            <input id="arquivo" type="file" placeholder="arquivo" name="arquivo" required>
-            <input type="submit" name="Enviar" id="Enviar" value="Enviar">
+            <fieldset>
+                <legend>Formulario 01</legend>
+                <label for="Nome">Nome</label>
+                <input id="Nome" type="text" placeholder="Nome" name="Nome" required>
+                <label for="numeros">Número</label>
+                <input id="numero" type="number" placeholder="números" name="numeros" required>
+                <label for="Senha">Senha</label>
+                <input id="Senha" type="password" placeholder="Senha" name="Senha" required>
+                <label for="data">Data Nascimento</label>
+                <input id="data" type="date" placeholder="Data" name="data" required>
+                <label for="arquivo">Enviar Arquivo</label>
+                <input id="arquivo" type="file" placeholder="arquivo" name="arquivo">
+                <label for="cpf">Cpf</label>
+                <input id="cpf" type="text" placeholder="000.000.000-00" pattern="\d{3}\.\d{3}\.\d{3}-\d{2}" "cpf" required>
+                <input type="submit" name="Enviar" id="Enviar" value="Enviar">
+             </fieldset>
         </form>
     </section> 
 </body>
